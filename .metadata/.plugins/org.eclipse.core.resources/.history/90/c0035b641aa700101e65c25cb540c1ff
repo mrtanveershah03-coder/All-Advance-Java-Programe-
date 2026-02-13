@@ -1,0 +1,27 @@
+package com.mrs;
+
+
+import jakarta.servlet.Filter;
+import jakarta.servlet.FilterChain;
+import jakarta.servlet.ServletException;
+import jakarta.servlet.ServletRequest;
+import jakarta.servlet.ServletResponse;
+import jakarta.servlet.annotation.WebFilter;
+
+
+import java.io.IOException;
+
+@WebFilter("/log")
+public class FilterServlet implements Filter{
+
+	@Override
+	public void doFilter(ServletRequest req, ServletResponse res, FilterChain fc)
+			throws IOException, ServletException {
+		UsersModel um = new UsersModel();
+		um.setUSERNAME(req.getParameter("Uname"));
+		um.setPASSWORD(Integer.parseInt(req.getParameter("pass")));
+		
+		LoginDAO ld = new LoginDAO();
+	}
+	
+}

@@ -1,0 +1,9 @@
+package com.mrs.retrive;
+
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.HttpServlet;
+
+@WebServlet("/first")
+public class RetriveServlet extends HttpServlet{
+
+}

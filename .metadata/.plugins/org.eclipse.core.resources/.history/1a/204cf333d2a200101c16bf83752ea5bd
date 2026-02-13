@@ -1,0 +1,8 @@
+package com.mrs.login;
+
+public class LoginDAO {
+	public Module name() {
+		
+		return Module;
+	}
+}

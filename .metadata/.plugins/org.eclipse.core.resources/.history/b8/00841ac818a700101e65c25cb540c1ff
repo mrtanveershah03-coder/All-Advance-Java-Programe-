@@ -1,0 +1,10 @@
+package com.mrs;
+
+import jakarta.servlet.annotation.WebFilter;
+import jakarta.servlet.http.HttpServlet;
+
+@SuppressWarnings("serial")
+@WebFilter("/log")
+public class FilterServlet extends HttpServlet{
+	
+}

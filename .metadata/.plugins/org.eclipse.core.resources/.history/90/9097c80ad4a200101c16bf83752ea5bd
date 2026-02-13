@@ -1,0 +1,32 @@
+package com.mrs.login;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+
+public class LoginDAO {
+	
+	Model mod = null;
+	
+	
+	public Model chekModel() {
+		
+		try {
+			
+			Connection con = DBConnection.getConnection();
+			PreparedStatement ps = con.prepareStatement("SELECT * FROM USER_DETAILS WHERE ID = ? AND PASS = ?");
+			ps.setInt(1, mod.getId());
+			ps.setInt(2, mod.getPass());
+			ResultSet rs = ps.executeQuery();
+			
+			if (rs.next()) {
+				mod = new Model();
+			}
+			
+			
+		} catch (Exception e) {
+			
+		}
+		return mod;
+	}
+}

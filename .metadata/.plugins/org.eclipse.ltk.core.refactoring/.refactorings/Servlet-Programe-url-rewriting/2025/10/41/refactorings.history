@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;Servlet-Programe-url-rewriting/src/main/webapp/input.html&apos; to &apos;Input.html&apos;" description="Rename resource &apos;input.html&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/webapp/input.html" name="Input.html" stamp="1759888022440" updateReferences="true"/>
+</session>

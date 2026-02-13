@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;DbCoonection.java&apos; to &apos;ServletPrograme-hidden-form-fild/src/main/java/com.mrs&apos;&#x0D;&#x0A;- Original project: &apos;Servlet Programe cookie 08&apos;&#x0D;&#x0A;- Destination element: &apos;ServletPrograme-hidden-form-fild/src/main/java/com.mrs&apos;&#x0D;&#x0A;- Original element: &apos;com.mrs.login.DbCoonection.java&apos;" description="Copy compilation unit" destination="=ServletPrograme-hidden-form-fild/src\/main\/java&lt;com.mrs" element1="/src\/main\/java&lt;com.mrs.login{DbCoonection.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1760147480081" units="1" version="1.0"/>
+</session>

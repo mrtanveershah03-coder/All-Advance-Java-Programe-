@@ -1,0 +1,42 @@
+package com.mrs.login;
+
+import java.net.http.HttpRequest;
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+
+import jakarta.servlet.http.HttpServletRequest;
+
+public class LoginDAO {
+	
+	Model mod = null;
+	
+	
+	public Model chekModel(HttpServletRequest req) {
+		
+		try {
+			
+			int id = Integer.parseInt(req.getParameter("uName"));
+			int pass = Integer.parseInt(req.getParameter("psw"));
+			
+			Connection con = DBConnection.getConnection();
+			PreparedStatement ps = con.prepareStatement("SELECT * FROM USER_DETAILS WHERE ID = ? AND PASS = ?");
+			ps.setInt(1, mod.id);
+			ps.setInt(2, mod.getPass());
+			ResultSet rs = ps.executeQuery();
+			
+			if (rs.next()) {
+				mod = new Model();
+				mod.setId(rs.getInt(1));
+				mod.setfName(rs.getString(2));
+				mod.setlName(rs.getString(3));
+				mod.setMail(rs.getString(4));
+				mod.setPass(rs.getInt(5));	
+			}
+			
+		} catch (Exception e) {
+			
+		}
+		return mod;
+	}
+}

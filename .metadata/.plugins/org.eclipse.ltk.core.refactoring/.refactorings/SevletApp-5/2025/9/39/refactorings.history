@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;test.ProductDeo&apos; to &apos;ProductDAO&apos;&#x0D;&#x0A;- Original project: &apos;SevletApp-5&apos;&#x0D;&#x0A;- Original element: &apos;test.ProductDeo&apos;&#x0D;&#x0A;- Renamed element: &apos;test.ProductDAO&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;ProductDeo&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/main\/java&lt;test{ProductDeo.java[ProductDeo" matchStrategy="1" name="ProductDAO" qualified="false" references="true" similarDeclarations="false" stamp="1758860228964" textual="false" version="1.0"/>
+</session>

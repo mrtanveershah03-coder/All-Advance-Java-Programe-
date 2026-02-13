@@ -1,0 +1,17 @@
+package com.mrs.login;
+
+public class LoginDAO {
+	
+	Module module = null;
+	
+	
+	public Module chekModel() {
+		
+		try {
+			
+		} catch (Exception e) {
+			
+		}
+		return module;
+	}
+}

@@ -1,0 +1,38 @@
+package com.mrs;
+
+public class EmployeeModel {
+	
+	private int ID;
+	private String NAME;
+	private String DEPARTMENT;
+	private int SALARY;
+	public int getID() {
+		return ID;
+	}
+	public void setID(int iD) {
+		ID = iD;
+	}
+	public String getNAME() {
+		return NAME;
+	}
+	public void setNAME(String nAME) {
+		NAME = nAME;
+	}
+	public String getDEPARTMENT() {
+		return DEPARTMENT;
+	}
+	public void setDEPARTMENT(String dEPARTMENT) {
+		DEPARTMENT = dEPARTMENT;
+	}
+	public int getSALARY() {
+		return SALARY;
+	}
+	public void setSALARY(int sALARY) {
+		SALARY = sALARY;
+	}
+	@Override
+	public String toString() {
+		return "EmployeeModel [ID=" + ID + ", NAME=" + NAME + ", DEPARTMENT=" + DEPARTMENT + ", SALARY=" + SALARY + "]";
+	}
+	
+}

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+	<form action="dis" method="post">
+		Product Name : <input type="text" name="pname"><br><br>
+		Product Price : <input type="text" name="pPrice"><br><br>
+		Product id  : <input type="text" name="pId"><br><br>
+		<input type="Submit" value="Display">
+	</form>
+</body>
+</html>

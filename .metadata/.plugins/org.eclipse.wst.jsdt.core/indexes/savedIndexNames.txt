@@ -1,0 +1,19 @@
+INDEX VERSION 1.4+D:\Addvanced code\Addvance Java Servelet\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+2624756945.index
+67739251.index
+3343578121.index
+2647856751.index
+2650395625.index
+2455513867.index
+108049759.index
+221070739.index
+2280958681.index
+2553076675.index
+1246226414.index
+1428857323.index
+1079313581.index
+1756814680.index
+3402065307.index
+2576723653.index
+1739312743.index
+3849827738.index
